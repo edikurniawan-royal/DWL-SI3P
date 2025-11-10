@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UTS DWL</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Bagian Header -->
+    <header class="header">
+      <h1>Royal Dashboard</h1>
+      <input type="text" placeholder="Cari Kelas, Dokumen, Aktivitas dll... " />
+    </header>
+
+    <!-- Bagian Navbar -->
+    <section class="container">
+      <div class="nav">
+        <a
+          href="#"
+          onclick='document.getElementById("nama").innerHTML = "Nama Mahasiswa "; document.getElementById("kelas").innerHTML = "Kelas ";'
+        >
+          Home
+        </a>
+
+        <a
+          href="#"
+          onclick='document.getElementById("nama").innerHTML = "Muahmmad Saitama Chan - "'
+          >Mahasiswa</a
+        >
+        <a
+          href="#"
+          onclick='document.getElementById("kelas").innerHTML = "SI-3X "'
+          >Kelas</a
+        >
+        <a 
+        href="#" onclick="changeBackground('aktivitas')" class="aktivitas"
+          >Aktivitas</a
+        >
+        <a 
+        href="#" onclick="changeBackground('statistik')" class="statistik"
+          >Statistik</a>
+        <a href="#" onclick="changeBackground('dokumen')" class="dokumen">Dokumen</a>
+        <a href="#" class="bluesky">Settings</a>
+        <a href="#" class="orange">Sign Out</a>
+      </div>
+
+      <!-- Bagian Main -->
+      <div class="main">
+        <div class="main-group">
+          <div class="group-text">
+            <h1>
+              Selamat Datang, <span id="nama">Nama Mahasiswa </span
+              ><span id="kelas">Kelas</span>
+            </h1>
+            <p>
+              Kamu memiliki Statistik, 3 Progres Kelas, 4 Aktivitas Selanjutnya
+              dan 3 Lampiran Dokumen yang ada pada aplikasi ini.
+            </p>
+          </div>
+          <div class="img">
+            <img src="foto.png" alt="" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Bagian Aside -->
+      <div class="aside">
+        <h3>Statistik Mahasiswa</h3>
+        <img src="Chart_Statistik.svg" alt="" />
+      </div>
+
+      <!-- Bagian Section -->
+      <div class="section1">
+        <h3>Progres Kelas</h3>
+        <div class="group">
+          <p>
+            <span>Matakuliah A<br /></span>78 pendaftar
+          </p>
+        </div>
+        <div class="group">
+          <p>
+            <span>Matakuliah B<br /></span>56 pendaftar
+          </p>
+        </div>
+        <div class="group">
+          <p>
+            <span>Matakuliah C<br /></span>77 pendaftar
+          </p>
+        </div>
+        <div class="group">
+          <p>
+            <span>Matakuliah D<br /></span>43 pendaftar
+          </p>
+        </div>
+      </div>
+
+      <div class="section2">
+        <h3>Aktivitas Selanjutnya</h3>
+        <div class="group">
+          <p>
+            <span>Perkuliahan Daring 1<br /></span>Senin, 15 Januari 2025
+          </p>
+        </div>
+        <div class="group">
+          <p>
+            <span>Perkuliahan Daring 2<br /></span>Senin, 15 Februari 2025
+          </p>
+        </div>
+        <div class="group">
+          <p>
+            <span>Perkuliahan Daring 3<br /></span>Senin, 15 Maret 2025
+          </p>
+        </div>
+        <div class="group">
+          <p>
+            <span>Perkuliahan Daring 4<br /></span>Senin, 15 April 2025
+          </p>
+        </div>
+      </div>
+
+      <!-- Bagian Footer -->
+      <div class="footer">
+        <h3>Lampiran</h3>
+        <div class="group  ">
+          <p>
+            <span>Lampiran Dokumen 1</span> - Matakuliah A | Tugas Bersama
+            Perkuliahan Daring |
+            <a href="#">Lihat Dokumen</a>
+          </p>
+        </div>
+        <div class="group ">
+          <p>
+            <span>Lampiran Dokumen 2</span> - Matakuliah B | Tugas Bersama
+            Perkuliahan Daring |
+            <a href="#">Lihat Dokumen</a>
+          </p>
+        </div>
+        <div class="group ">
+          <p>
+            <span>Lampiran Dokumen 3</span> - Matakuliah C | Tugas Bersama
+            Perkuliahan Daring |
+            <a href="#">Lihat Dokumen</a>
+          </p>
+        </div>
+      </div>
+    </section>
+   <!-- ... (di dalam tag <body>, sebelum </body>) ... -->
+<script>
+  function changeBackground(menuType) {
+    var section1 = document.querySelector(".section1");
+    var section2 = document.querySelector(".section2");
+    var aside = document.querySelector(".aside");
+    var dokumen = document.querySelector(".footer");
+
+    if (menuType === "aktivitas") {
+      // Mengubah background section1 dan section2 ketika 'Aktivitas' diklik
+      section1.style.backgroundColor = "#ffdddd"; // Contoh warna merah muda
+      section2.style.backgroundColor = "#ffdddd";
+      aside.style.backgroundColor = "#fff";
+      dokumen.style.backgroundColor = "#fff";
+    } else if (menuType === "statistik") {
+      // Mengubah background section1 dan section2 ketika 'Statistik' diklik
+      section1.style.backgroundColor = "#fff"; // Contoh warna hijau muda
+      section2.style.backgroundColor = "#fff";
+      aside.style.backgroundColor = "#ffdddd";
+      dokumen.style.backgroundColor = "#fff";
+    } else if (menuType === "dokumen") {
+      // Mengubah background section1 dan section2 ketika 'Dokumen' diklik
+      section1.style.backgroundColor = "#fff"; // Contoh warna biru muda
+      section2.style.backgroundColor = "#fff";
+      aside.style.backgroundColor = "#fff";
+      dokumen.style.backgroundColor = "#ffdddd";
+    }
+  }
+</script>
+</body>
+</html>
+
+  </body>
+</html>
